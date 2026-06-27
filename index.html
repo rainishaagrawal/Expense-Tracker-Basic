@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoneyTrack Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="logo">MoneyTrack</h1>
+        <main class="main-content">
+            <div class="dashboardpage">
+                <h1 class="maintitle" id="welcome-title">Dashboard</h1>
+                <div class="header-right">
+                    <div class="notification-icon">
+                        <span class="material-symbols-outlined">notifications</span>
+                        <span class="dot"></span>
+                    </div>
+                    <div class="profile">
+                        <span class="material-symbols-outlined profile-avatar">account_circle</span>
+                        <span class="material-symbols-outlined arrow">keyboard_arrow_down</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mainbox2">
+                <div class="box1">
+                    
+                    <div class="info1 budget-section">
+                        <div class="budget-header-row">
+                            <h2>Budget</h2>
+                        </div>
+
+                        <div class="budget-main-content">
+                            <div class="budget-rings">
+                                <div class="ring-item">
+                                    <div class="progress-ring-box green-ring">
+                                        <span class="material-symbols-outlined">arrow_upward</span>
+                                    </div>
+                                    <div class="ring-text">
+                                        <p>Total Income</p>
+                                        <h3 id="total-income">$0.00</h3>
+                                    </div>
+                                </div>
+                                <div class="ring-item">
+                                    <div class="progress-ring-box red-ring">
+                                        <span class="material-symbols-outlined">arrow_downward</span>
+                                    </div>
+                                    <div class="ring-text">
+                                        <p>Total Expense</p>
+                                        <h3 id="total-expense">$0.00</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="remaining-budget-box">
+                                <p>Remaining budget</p>
+                                <h2 class="rem-amount" id="remaining-budget">$0.00</h2>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info2">
+                        <div class="transactionheader">
+                            <h2>Transactions</h2>
+                            <div class="header-actions">
+                                <button class="add-btn" id="add-btn">+ Add transaction</button>
+                            </div>
+                        </div>
+                        
+                        <div class="tab-menu">
+                            <span class="tab active">Latest</span>
+                        </div>
+
+                        <div class="transactionlist" id="transaction-list">
+                            </div>
+                    </div>
+
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
